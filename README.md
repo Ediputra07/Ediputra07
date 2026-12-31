@@ -1,73 +1,28 @@
-![BangEdy](./assets/github-header-image.png)
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ediputra07"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=ediputra07&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-tank?username=ediputra07&mode=dark&v=2026-11-11" width="100%" alt="Edi Putra's repositories as an aquarium" />
+</picture></a>
 
-<div align="center">
+<sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDAE&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Edi+Putra+%F0%9F%91%8B;Information+Systems+Student;Aspiring+Full-Stack+Developer;AI-Assisted+Engineering" alt="Typing SVG" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=ediputra07&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-about?username=ediputra07&mode=dark&v=2026-11-11" width="100%" alt="About Edi Putra: - Code ninja by day, bug hunter by night · - Part-of @WargaLab-Information-Systems" />
+</picture>
 
-<br/>
+<a href="https://github.com/Ediputra07/.github"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=ediputra07&i=0&r=.github&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=ediputra07&i=0&r=.github&mode=dark&v=2026-11-11" width="49%" alt=".github: Default community health files" /></picture></a> <a href="https://github.com/Ediputra07/pab-kelompok2"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=ediputra07&i=1&r=pab-kelompok2&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=ediputra07&i=1&r=pab-kelompok2&mode=dark&v=2026-11-11" width="49%" alt="pab-kelompok2: MonDex | Ensiklopedia Pokémon berbahasa Indonesia untuk Android. Cari Pokémon, dengarkan suaranya, simpan koleksi, dan mainkan kuis siluet. Dibuat dengan Flutter dan PokeAPI." /></picture></a>
+<a href="https://github.com/Ediputra07/pcd-klasifikasi-wbc"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=ediputra07&i=2&r=pcd-klasifikasi-wbc&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=ediputra07&i=2&r=pcd-klasifikasi-wbc&mode=dark&v=2026-11-11" width="49%" alt="pcd-klasifikasi-wbc: " /></picture></a> <a href="https://github.com/Ediputra07/runadapt"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=ediputra07&i=3&r=runadapt&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=ediputra07&i=3&r=runadapt&mode=dark&v=2026-11-11" width="49%" alt="runadapt: Pelatih lari adaptif berbasis web. SPA Next.js, API Laravel, dua instance Docker di belakang Nginx dan PostgreSQL di Supabase." /></picture></a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bangedy07)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/bgdyptr)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-stack?username=ediputra07&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-stack?username=ediputra07&mode=dark&v=2026-11-11" width="100%" alt="Languages: Jupyter Notebook, PHP, Dart, TypeScript, Blade, CSS" />
+</picture>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-log?username=ediputra07&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-log?username=ediputra07&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
----
+<a href="https://github.com/ediputra07">GitHub</a>
 
-### 💫 About Me
-
-- 🎓 **Education**: Information Systems Student with a passion for web engineering.
-- 💡 **Philosophy**: Building real-world web apps from the ground up — prioritizing **why** things work, not just **how**.
-- 🛠️ **Current Stack**: Deep-diving into full-stack development with **React, Vite, Tailwind CSS, and Supabase**.
-- 🤖 **Workflow**: Thoughtfully integrating AI tools (**Claude, GitHub Copilot**) to accelerate learning, optimize debugging, and ship clean code.
-- 🎮 **Interests**: Exploring interactive web experiences and game development.
-
----
-
-### ⚡ Tech Stack & Tooling
-
-**`> Current Development Stack`**
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,vite,tailwind,supabase&theme=dark" alt="Current Stack" />
-  </a>
-</p>
-
-**`> Core Fundamentals & Languages`**
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,php,py&theme=dark" alt="Fundamentals" />
-  </a>
-</p>
-
-**`> Workflow & Tools`**
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,git,github,postman&theme=dark" alt="Tools" />
-  </a>
-</p>
-
----
-
-### 📊 Telemetry & Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ediputra07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="150" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=Ediputra07&theme=tokyonight&hide_border=true" height="150" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ediputra07&layout=compact&theme=tokyonight&hide_border=true" height="140" alt="Top Languages" />
-</div>
-
----
-
-### 🐍 Contribution Stream
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Ediputra07/Ediputra07/output/snake.svg" alt="Contribution snake animation" />
-</div>
-
+<sub>Aquarium · fish are repos, seaweed is contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ediputra07">GitSkins</a></sub>
