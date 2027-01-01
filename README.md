@@ -7,7 +7,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=ediputra07&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-about?username=ediputra07&mode=dark&v=2026-11-11" width="100%" alt="About Edi Putra: - Code ninja by day, bug hunter by night · - Part-of @WargaLab-Information-Systems" />
+  <img src="https://www.gitskins.com/api/section/aqua-about?username=ediputra07&mode=dark&v=2026-11-11" width="100%" alt="About Edi Putra: Code ninja by day, bug hunter by night, Part-of @WargaLab-Information-Systems" />
 </picture>
 
 <a href="https://github.com/Ediputra07/.github"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=ediputra07&i=0&r=.github&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=ediputra07&i=0&r=.github&mode=dark&v=2026-11-11" width="49%" alt=".github: Default community health files" /></picture></a> <a href="https://github.com/Ediputra07/pab-kelompok2"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=ediputra07&i=1&r=pab-kelompok2&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=ediputra07&i=1&r=pab-kelompok2&mode=dark&v=2026-11-11" width="49%" alt="pab-kelompok2: MonDex | Ensiklopedia Pokémon berbahasa Indonesia untuk Android. Cari Pokémon, dengarkan suaranya, simpan koleksi, dan mainkan kuis siluet. Dibuat dengan Flutter dan PokeAPI." /></picture></a>
