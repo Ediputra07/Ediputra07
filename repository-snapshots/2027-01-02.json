@@ -1,0 +1,100 @@
+{
+  "date_wib": "2027-01-02",
+  "source": "GitHub public REST API (automated snapshot)",
+  "total_repositories": 13,
+  "total_stars": 12,
+  "total_forks": 2,
+  "repositories": [
+    {
+      "name": ".github",
+      "language": null,
+      "stars": 1,
+      "forks": 0,
+      "open_issues_and_pull_requests": 0
+    },
+    {
+      "name": "ebus",
+      "language": "HTML",
+      "stars": 1,
+      "forks": 0,
+      "open_issues_and_pull_requests": 0
+    },
+    {
+      "name": "Ediputra07",
+      "language": null,
+      "stars": 1,
+      "forks": 0,
+      "open_issues_and_pull_requests": 0
+    },
+    {
+      "name": "OPREC_WARGALAB2025_240441100011_EDI-PUTRA",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "open_issues_and_pull_requests": 0
+    },
+    {
+      "name": "pab-kelompok2",
+      "language": "Dart",
+      "stars": 1,
+      "forks": 0,
+      "open_issues_and_pull_requests": 0
+    },
+    {
+      "name": "pbwl-deploy-test",
+      "language": "PHP",
+      "stars": 0,
+      "forks": 0,
+      "open_issues_and_pull_requests": 0
+    },
+    {
+      "name": "pcd-klasifikasi-wbc",
+      "language": "Jupyter Notebook",
+      "stars": 1,
+      "forks": 1,
+      "open_issues_and_pull_requests": 0
+    },
+    {
+      "name": "pengajuan_surat",
+      "language": "PHP",
+      "stars": 1,
+      "forks": 0,
+      "open_issues_and_pull_requests": 0
+    },
+    {
+      "name": "runadapt",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "open_issues_and_pull_requests": 2
+    },
+    {
+      "name": "sim_persedian_barang",
+      "language": "PHP",
+      "stars": 1,
+      "forks": 1,
+      "open_issues_and_pull_requests": 0
+    },
+    {
+      "name": "spk-waspas",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "open_issues_and_pull_requests": 0
+    },
+    {
+      "name": "UAS_02",
+      "language": "PHP",
+      "stars": 1,
+      "forks": 0,
+      "open_issues_and_pull_requests": 0
+    },
+    {
+      "name": "workshop-pt2",
+      "language": "PHP",
+      "stars": 1,
+      "forks": 0,
+      "open_issues_and_pull_requests": 0
+    }
+  ]
+}
