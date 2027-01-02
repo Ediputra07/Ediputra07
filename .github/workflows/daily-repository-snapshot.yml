@@ -1,0 +1,71 @@
+name: Daily Repository Snapshot
+
+on:
+  schedule:
+    - cron: '17 15 * * *' # 22:17 WIB (UTC+7)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-public-repository-snapshot
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Fetch public repository metrics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --paginate --slurp "users/${GITHUB_REPOSITORY_OWNER}/repos?type=owner&per_page=100" > "$RUNNER_TEMP/public-repos.json"
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timedelta, timezone
+          from pathlib import Path
+
+          day = datetime.now(timezone(timedelta(hours=7))).date().isoformat()
+          folder = Path('repository-snapshots')
+          destination = folder / f'{day}.json'
+          if destination.exists():
+              print(f'Snapshot already exists: {destination}')
+              raise SystemExit(0)
+
+          pages = json.loads((Path(os.environ['RUNNER_TEMP']) / 'public-repos.json').read_text())
+          repos = sorted((r for page in pages for r in page if not r['private'] and not r['fork'] and not r['archived']), key=lambda r: r['name'].casefold())
+          snapshot = {
+              'date_wib': day,
+              'source': 'GitHub public REST API (automated snapshot)',
+              'total_repositories': len(repos),
+              'total_stars': sum(r['stargazers_count'] for r in repos),
+              'total_forks': sum(r['forks_count'] for r in repos),
+              'repositories': [
+                  {'name': r['name'], 'language': r['language'], 'stars': r['stargazers_count'], 'forks': r['forks_count'], 'open_issues_and_pull_requests': r['open_issues_count']}
+                  for r in repos
+              ]
+          }
+          folder.mkdir(exist_ok=True)
+          destination.write_text(json.dumps(snapshot, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+          print(f'Saved {destination}')
+          PY
+
+      - name: Commit and push the automated snapshot
+        env:
+          OWNER_ID: ${{ github.repository_owner_id }}
+          OWNER_NAME: ${{ github.repository_owner }}
+        run: |
+          git config user.name "$OWNER_NAME"
+          git config user.email "$OWNER_ID+$OWNER_NAME@users.noreply.github.com"
+          git add -- repository-snapshots/
+          if git diff --cached --quiet; then
+            echo 'No new daily snapshot; skipping commit.'
+            exit 0
+          fi
+          git commit -m 'chore: update automated public repository snapshot'
+          git push origin HEAD
